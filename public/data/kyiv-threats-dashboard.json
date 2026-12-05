@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-04T17:57:44.602Z",
+    "generatedAt": "2026-12-05T00:57:41.588Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 10555,
-    "totalObservations": 1752,
-    "totalEpisodes": 767,
-    "latestSourceAt": "2026-12-04T17:46:26+00:00",
+    "totalSourcePosts": 10565,
+    "totalObservations": 1755,
+    "totalEpisodes": 768,
+    "latestSourceAt": "2026-12-04T23:23:01+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5448,13 +5448,13 @@
       "label": "4 Dec 2026",
       "start": "2026-12-04",
       "end": "2026-12-04",
-      "total": 2,
+      "total": 3,
       "categories": {
         "attack-drone": 0,
         "jet-drone": 2,
         "banderol": 0,
         "cruise-missile": 0,
-        "ballistic-missile": 0
+        "ballistic-missile": 1
       }
     }
   ],
@@ -7298,13 +7298,13 @@
       "label": "Uke 49, 2026",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "total": 9,
+      "total": 10,
       "categories": {
         "attack-drone": 1,
         "jet-drone": 7,
         "banderol": 0,
         "cruise-missile": 0,
-        "ballistic-missile": 1
+        "ballistic-missile": 2
       }
     }
   ],
@@ -7874,22 +7874,36 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 8,
+      "total": 9,
       "categories": {
         "attack-drone": 1,
         "jet-drone": 6,
         "banderol": 0,
         "cruise-missile": 0,
-        "ballistic-missile": 1
+        "ballistic-missile": 2
       }
     }
   ],
   "recentEpisodes": [
     {
+      "id": "ballistic-missile-102055",
+      "category": "ballistic-missile",
+      "startedAt": "2026-12-04T19:21:43+00:00",
+      "endedAt": "2026-12-04T19:21:43+00:00",
+      "sourcePosts": [
+        {
+          "id": 102055,
+          "publishedAt": "2026-12-04T19:21:43+00:00",
+          "text": "🚀 Балістика на Київ",
+          "url": "https://t.me/kpszsu/102055"
+        }
+      ]
+    },
+    {
       "id": "jet-drone-102032",
       "category": "jet-drone",
       "startedAt": "2026-12-04T17:45:03+00:00",
-      "endedAt": "2026-12-04T17:46:26+00:00",
+      "endedAt": "2026-12-04T19:45:28+00:00",
       "sourcePosts": [
         {
           "id": 102032,
@@ -7902,6 +7916,18 @@
           "publishedAt": "2026-12-04T17:46:26+00:00",
           "text": "🏍 Київ: Реактивний БпЛА курсом на Дарницю",
           "url": "https://t.me/kpszsu/102033"
+        },
+        {
+          "id": 102060,
+          "publishedAt": "2026-12-04T19:42:03+00:00",
+          "text": "🏍Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
+          "url": "https://t.me/kpszsu/102060"
+        },
+        {
+          "id": 102061,
+          "publishedAt": "2026-12-04T19:45:28+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Оболонь",
+          "url": "https://t.me/kpszsu/102061"
         }
       ]
     },
@@ -8636,20 +8662,6 @@
           "publishedAt": "2026-11-21T05:29:38+00:00",
           "text": "🏍 Реактивний БпЛА на Київ зі сходу.",
           "url": "https://t.me/kpszsu/97954"
-        }
-      ]
-    },
-    {
-      "id": "attack-drone-97917",
-      "category": "attack-drone",
-      "startedAt": "2026-11-21T02:57:28+00:00",
-      "endedAt": "2026-11-21T02:57:28+00:00",
-      "sourcePosts": [
-        {
-          "id": 97917,
-          "publishedAt": "2026-11-21T02:57:28+00:00",
-          "text": "🛵 Група БпЛА на Київ з півдня.",
-          "url": "https://t.me/kpszsu/97917"
         }
       ]
     }
