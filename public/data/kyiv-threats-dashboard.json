@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-06T00:03:46.384Z",
+    "generatedAt": "2026-12-06T07:31:26.505Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 10605,
-    "totalObservations": 1764,
-    "totalEpisodes": 772,
-    "latestSourceAt": "2026-12-05T21:08:35+00:00",
+    "totalSourcePosts": 10616,
+    "totalObservations": 1768,
+    "totalEpisodes": 774,
+    "latestSourceAt": "2026-12-06T05:28:03+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5470,6 +5470,20 @@
         "cruise-missile": 0,
         "ballistic-missile": 1
       }
+    },
+    {
+      "id": "2026-12-06",
+      "label": "6 Dec 2026",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "total": 2,
+      "categories": {
+        "attack-drone": 0,
+        "jet-drone": 2,
+        "banderol": 0,
+        "cruise-missile": 0,
+        "ballistic-missile": 0
+      }
     }
   ],
   "weekly": [
@@ -7312,10 +7326,10 @@
       "label": "Uke 49, 2026",
       "start": "2026-11-30",
       "end": "2026-12-06",
-      "total": 14,
+      "total": 16,
       "categories": {
         "attack-drone": 1,
-        "jet-drone": 10,
+        "jet-drone": 12,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 3
@@ -7888,10 +7902,10 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 13,
+      "total": 15,
       "categories": {
         "attack-drone": 1,
-        "jet-drone": 9,
+        "jet-drone": 11,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 3
@@ -7899,6 +7913,46 @@
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "jet-drone-102362",
+      "category": "jet-drone",
+      "startedAt": "2026-12-06T04:35:17+00:00",
+      "endedAt": "2026-12-06T05:17:38+00:00",
+      "sourcePosts": [
+        {
+          "id": 102362,
+          "publishedAt": "2026-12-06T04:35:17+00:00",
+          "text": "🏍 Київ: реактивний БпЛА курсом на Троєщину.",
+          "url": "https://t.me/kpszsu/102362"
+        },
+        {
+          "id": 102367,
+          "publishedAt": "2026-12-06T05:14:59+00:00",
+          "text": "🏍 Реактивний БпЛа повз Велику Димерку, курсом на Київ.",
+          "url": "https://t.me/kpszsu/102367"
+        },
+        {
+          "id": 102369,
+          "publishedAt": "2026-12-06T05:17:38+00:00",
+          "text": "🏍 Київ: реактивний БпЛА над містом (Троєщина)",
+          "url": "https://t.me/kpszsu/102369"
+        }
+      ]
+    },
+    {
+      "id": "jet-drone-102344",
+      "category": "jet-drone",
+      "startedAt": "2026-12-06T01:53:07+00:00",
+      "endedAt": "2026-12-06T01:53:07+00:00",
+      "sourcePosts": [
+        {
+          "id": 102344,
+          "publishedAt": "2026-12-06T01:53:07+00:00",
+          "text": "🏍 Реактивний БпЛА повз Димер курсом на Київ/Вишгород",
+          "url": "https://t.me/kpszsu/102344"
+        }
+      ]
+    },
     {
       "id": "jet-drone-102293",
       "category": "jet-drone",
@@ -8642,34 +8696,6 @@
           "publishedAt": "2026-11-23T14:13:08+00:00",
           "text": "🏍 Реактивний БпЛА повз Баришівку, курс на Київ.",
           "url": "https://t.me/kpszsu/98709"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-98615",
-      "category": "jet-drone",
-      "startedAt": "2026-11-23T05:13:35+00:00",
-      "endedAt": "2026-11-23T05:13:35+00:00",
-      "sourcePosts": [
-        {
-          "id": 98615,
-          "publishedAt": "2026-11-23T05:13:35+00:00",
-          "text": "🏍 Київ - реактивний БпЛА над містом.",
-          "url": "https://t.me/kpszsu/98615"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-98594",
-      "category": "jet-drone",
-      "startedAt": "2026-11-23T01:59:08+00:00",
-      "endedAt": "2026-11-23T01:59:08+00:00",
-      "sourcePosts": [
-        {
-          "id": 98594,
-          "publishedAt": "2026-11-23T01:59:08+00:00",
-          "text": "🏍 Реактивний БпЛА на Київ/Бровари з півночі.",
-          "url": "https://t.me/kpszsu/98594"
         }
       ]
     }
