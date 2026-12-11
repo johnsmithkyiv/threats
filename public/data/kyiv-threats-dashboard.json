@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-11T03:26:26.438Z",
+    "generatedAt": "2026-12-11T20:52:39.173Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 10827,
-    "totalObservations": 1810,
-    "totalEpisodes": 788,
-    "latestSourceAt": "2026-12-11T02:38:38+00:00",
+    "totalSourcePosts": 10841,
+    "totalObservations": 1813,
+    "totalEpisodes": 790,
+    "latestSourceAt": "2026-12-11T19:56:43+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5540,6 +5540,20 @@
         "cruise-missile": 0,
         "ballistic-missile": 2
       }
+    },
+    {
+      "id": "2026-12-11",
+      "label": "11 Dec 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "total": 2,
+      "categories": {
+        "attack-drone": 0,
+        "jet-drone": 2,
+        "banderol": 0,
+        "cruise-missile": 0,
+        "ballistic-missile": 0
+      }
     }
   ],
   "weekly": [
@@ -7396,10 +7410,10 @@
       "label": "Uke 50, 2026",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "total": 11,
+      "total": 13,
       "categories": {
         "attack-drone": 0,
-        "jet-drone": 8,
+        "jet-drone": 10,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 3
@@ -7972,10 +7986,10 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 29,
+      "total": 31,
       "categories": {
         "attack-drone": 2,
-        "jet-drone": 21,
+        "jet-drone": 23,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 6
@@ -7983,6 +7997,40 @@
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "jet-drone-104144",
+      "category": "jet-drone",
+      "startedAt": "2026-12-11T17:30:44+00:00",
+      "endedAt": "2026-12-11T17:30:44+00:00",
+      "sourcePosts": [
+        {
+          "id": 104144,
+          "publishedAt": "2026-12-11T17:30:44+00:00",
+          "text": "🏍 Реактивний БпЛА повз Чабани, курсом на Київ.",
+          "url": "https://t.me/kpszsu/104144"
+        }
+      ]
+    },
+    {
+      "id": "jet-drone-104069",
+      "category": "jet-drone",
+      "startedAt": "2026-12-11T11:17:47+00:00",
+      "endedAt": "2026-12-11T11:19:39+00:00",
+      "sourcePosts": [
+        {
+          "id": 104069,
+          "publishedAt": "2026-12-11T11:17:47+00:00",
+          "text": "🏍 Київ: реактивний БпЛА над містом (Троєщина)",
+          "url": "https://t.me/kpszsu/104069"
+        },
+        {
+          "id": 104071,
+          "publishedAt": "2026-12-11T11:19:39+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Борщагівку.",
+          "url": "https://t.me/kpszsu/104071"
+        }
+      ]
+    },
     {
       "id": "ballistic-missile-103901",
       "category": "ballistic-missile",
@@ -8714,118 +8762,6 @@
           "publishedAt": "2026-12-01T09:13:10+00:00",
           "text": "🚀Ще балістична ракета на Київ",
           "url": "https://t.me/kpszsu/101062"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-100897",
-      "category": "jet-drone",
-      "startedAt": "2026-12-01T03:31:19+00:00",
-      "endedAt": "2026-12-01T10:28:02+00:00",
-      "sourcePosts": [
-        {
-          "id": 100897,
-          "publishedAt": "2026-12-01T03:31:19+00:00",
-          "text": "🏍 Реактивний БпЛА курсом на Київ з півночі.",
-          "url": "https://t.me/kpszsu/100897"
-        },
-        {
-          "id": 100918,
-          "publishedAt": "2026-12-01T04:12:32+00:00",
-          "text": "🏍 Реактивний БпЛА курсом на Київ з півночі.",
-          "url": "https://t.me/kpszsu/100918"
-        },
-        {
-          "id": 100947,
-          "publishedAt": "2026-12-01T04:26:04+00:00",
-          "text": "🏍 Реактивний БпЛА на Київ з півночі.",
-          "url": "https://t.me/kpszsu/100947"
-        },
-        {
-          "id": 100955,
-          "publishedAt": "2026-12-01T04:35:15+00:00",
-          "text": "🏍 Реактивні БпЛА з півночі на Київ. Перебувайте в безпечних місцях!",
-          "url": "https://t.me/kpszsu/100955"
-        },
-        {
-          "id": 100960,
-          "publishedAt": "2026-12-01T04:47:08+00:00",
-          "text": "🏍 Реактивні БпЛА з півночі на Київ.",
-          "url": "https://t.me/kpszsu/100960"
-        },
-        {
-          "id": 100982,
-          "publishedAt": "2026-12-01T05:22:28+00:00",
-          "text": "🏍 Реактивний БпЛА на Київ з півночі.",
-          "url": "https://t.me/kpszsu/100982"
-        },
-        {
-          "id": 100995,
-          "publishedAt": "2026-12-01T06:33:09+00:00",
-          "text": "🏍 Реактивний БпЛА курсом на Київ з півночі.",
-          "url": "https://t.me/kpszsu/100995"
-        },
-        {
-          "id": 100999,
-          "publishedAt": "2026-12-01T06:56:57+00:00",
-          "text": "🏍 Реактивний БпЛА повз Димер курсом на Київ/Вишгород",
-          "url": "https://t.me/kpszsu/100999"
-        },
-        {
-          "id": 101001,
-          "publishedAt": "2026-12-01T06:59:45+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА на Виноградар",
-          "url": "https://t.me/kpszsu/101001"
-        },
-        {
-          "id": 101011,
-          "publishedAt": "2026-12-01T07:27:37+00:00",
-          "text": "🏍Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
-          "url": "https://t.me/kpszsu/101011"
-        },
-        {
-          "id": 101013,
-          "publishedAt": "2026-12-01T07:33:18+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА над містом (Оболонь)",
-          "url": "https://t.me/kpszsu/101013"
-        },
-        {
-          "id": 101029,
-          "publishedAt": "2026-12-01T08:09:22+00:00",
-          "text": "🏍 Київ: реактивний БпЛА над містом (Оболонь)",
-          "url": "https://t.me/kpszsu/101029"
-        },
-        {
-          "id": 101052,
-          "publishedAt": "2026-12-01T08:55:40+00:00",
-          "text": "🏍 Київ: реактивний БпЛА над містом (Нивки)",
-          "url": "https://t.me/kpszsu/101052"
-        },
-        {
-          "id": 101059,
-          "publishedAt": "2026-12-01T09:10:00+00:00",
-          "text": "🏍 Реактивний БпЛА повз Димер курсом на Київ/Вишгород",
-          "url": "https://t.me/kpszsu/101059"
-        },
-        {
-          "id": 101086,
-          "publishedAt": "2026-12-01T10:28:02+00:00",
-          "text": "🏍 Київ: реактивний БпЛА над містом (Лісовий масив)",
-          "url": "https://t.me/kpszsu/101086"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-100638",
-      "category": "jet-drone",
-      "startedAt": "2026-11-30T03:23:36+00:00",
-      "endedAt": "2026-11-30T03:23:36+00:00",
-      "sourcePosts": [
-        {
-          "id": 100638,
-          "publishedAt": "2026-11-30T03:23:36+00:00",
-          "text": "🏍 Реактивний БпЛА повз/на Бровари у напрямку Києва.",
-          "url": "https://t.me/kpszsu/100638"
         }
       ]
     }
