@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-18T06:35:10.785Z",
+    "generatedAt": "2026-12-18T13:52:20.808Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 10962,
-    "totalObservations": 1827,
-    "totalEpisodes": 795,
-    "latestSourceAt": "2026-12-18T05:59:30+00:00",
+    "totalSourcePosts": 10978,
+    "totalObservations": 1830,
+    "totalEpisodes": 797,
+    "latestSourceAt": "2026-12-18T13:29:50+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5602,10 +5602,10 @@
       "label": "18 Dec 2026",
       "start": "2026-12-18",
       "end": "2026-12-18",
-      "total": 1,
+      "total": 3,
       "categories": {
         "attack-drone": 0,
-        "jet-drone": 1,
+        "jet-drone": 3,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 0
@@ -7480,10 +7480,10 @@
       "label": "Uke 51, 2026",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "total": 5,
+      "total": 7,
       "categories": {
         "attack-drone": 0,
-        "jet-drone": 4,
+        "jet-drone": 6,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 1
@@ -8056,10 +8056,10 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 36,
+      "total": 38,
       "categories": {
         "attack-drone": 2,
-        "jet-drone": 27,
+        "jet-drone": 29,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 7
@@ -8067,6 +8067,40 @@
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "jet-drone-106019",
+      "category": "jet-drone",
+      "startedAt": "2026-12-18T13:21:02+00:00",
+      "endedAt": "2026-12-18T13:29:50+00:00",
+      "sourcePosts": [
+        {
+          "id": 106019,
+          "publishedAt": "2026-12-18T13:21:02+00:00",
+          "text": "🏍 Реактивний БпЛА на Баришівку зі сходу, курс на Київ.",
+          "url": "https://t.me/kpszsu/106019"
+        },
+        {
+          "id": 106021,
+          "publishedAt": "2026-12-18T13:29:50+00:00",
+          "text": "🏍 Реактивний БпЛА на Київ зі сходу.",
+          "url": "https://t.me/kpszsu/106021"
+        }
+      ]
+    },
+    {
+      "id": "jet-drone-105938",
+      "category": "jet-drone",
+      "startedAt": "2026-12-18T08:09:43+00:00",
+      "endedAt": "2026-12-18T08:09:43+00:00",
+      "sourcePosts": [
+        {
+          "id": 105938,
+          "publishedAt": "2026-12-18T08:09:43+00:00",
+          "text": "🏍 Реактивний БпЛА на Київ з півночі.",
+          "url": "https://t.me/kpszsu/105938"
+        }
+      ]
+    },
     {
       "id": "jet-drone-105879",
       "category": "jet-drone",
@@ -8726,58 +8760,6 @@
           "publishedAt": "2026-12-04T19:21:43+00:00",
           "text": "🚀 Балістика на Київ",
           "url": "https://t.me/kpszsu/102055"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-102032",
-      "category": "jet-drone",
-      "startedAt": "2026-12-04T17:45:03+00:00",
-      "endedAt": "2026-12-04T19:45:28+00:00",
-      "sourcePosts": [
-        {
-          "id": 102032,
-          "publishedAt": "2026-12-04T17:45:03+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на місто зі сходу",
-          "url": "https://t.me/kpszsu/102032"
-        },
-        {
-          "id": 102033,
-          "publishedAt": "2026-12-04T17:46:26+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Дарницю",
-          "url": "https://t.me/kpszsu/102033"
-        },
-        {
-          "id": 102060,
-          "publishedAt": "2026-12-04T19:42:03+00:00",
-          "text": "🏍Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
-          "url": "https://t.me/kpszsu/102060"
-        },
-        {
-          "id": 102061,
-          "publishedAt": "2026-12-04T19:45:28+00:00",
-          "text": "🏍 Київ: реактивний БпЛА на Оболонь",
-          "url": "https://t.me/kpszsu/102061"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-101861",
-      "category": "jet-drone",
-      "startedAt": "2026-12-04T01:16:40+00:00",
-      "endedAt": "2026-12-04T01:17:45+00:00",
-      "sourcePosts": [
-        {
-          "id": 101861,
-          "publishedAt": "2026-12-04T01:16:40+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Оболонь.",
-          "url": "https://t.me/kpszsu/101861"
-        },
-        {
-          "id": 101862,
-          "publishedAt": "2026-12-04T01:17:45+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Печерськ.",
-          "url": "https://t.me/kpszsu/101862"
         }
       ]
     }
