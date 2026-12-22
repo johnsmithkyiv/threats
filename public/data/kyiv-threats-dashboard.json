@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-22T01:25:11.683Z",
+    "generatedAt": "2026-12-22T08:53:20.421Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 11091,
-    "totalObservations": 1841,
-    "totalEpisodes": 802,
-    "latestSourceAt": "2026-12-21T23:13:28+00:00",
+    "totalSourcePosts": 11094,
+    "totalObservations": 1842,
+    "totalEpisodes": 803,
+    "latestSourceAt": "2026-12-22T08:30:06+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5638,6 +5638,20 @@
         "cruise-missile": 0,
         "ballistic-missile": 0
       }
+    },
+    {
+      "id": "2026-12-22",
+      "label": "22 Dec 2026",
+      "start": "2026-12-22",
+      "end": "2026-12-22",
+      "total": 1,
+      "categories": {
+        "attack-drone": 0,
+        "jet-drone": 1,
+        "banderol": 0,
+        "cruise-missile": 0,
+        "ballistic-missile": 0
+      }
     }
   ],
   "weekly": [
@@ -7516,6 +7530,20 @@
         "cruise-missile": 0,
         "ballistic-missile": 1
       }
+    },
+    {
+      "id": "2026-W52",
+      "label": "Uke 52, 2026",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "total": 1,
+      "categories": {
+        "attack-drone": 0,
+        "jet-drone": 1,
+        "banderol": 0,
+        "cruise-missile": 0,
+        "ballistic-missile": 0
+      }
     }
   ],
   "monthly": [
@@ -8084,10 +8112,10 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 43,
+      "total": 44,
       "categories": {
         "attack-drone": 5,
-        "jet-drone": 31,
+        "jet-drone": 32,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 7
@@ -8095,6 +8123,20 @@
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "jet-drone-106949",
+      "category": "jet-drone",
+      "startedAt": "2026-12-22T08:30:06+00:00",
+      "endedAt": "2026-12-22T08:30:06+00:00",
+      "sourcePosts": [
+        {
+          "id": 106949,
+          "publishedAt": "2026-12-22T08:30:06+00:00",
+          "text": "🏍 Реактивний БпЛА повз Димер у напрямку Києва.",
+          "url": "https://t.me/kpszsu/106949"
+        }
+      ]
+    },
     {
       "id": "jet-drone-106629",
       "category": "jet-drone",
@@ -8780,20 +8822,6 @@
           "publishedAt": "2026-12-06T05:17:38+00:00",
           "text": "🏍 Київ: реактивний БпЛА над містом (Троєщина)",
           "url": "https://t.me/kpszsu/102369"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-102344",
-      "category": "jet-drone",
-      "startedAt": "2026-12-06T01:53:07+00:00",
-      "endedAt": "2026-12-06T01:53:07+00:00",
-      "sourcePosts": [
-        {
-          "id": 102344,
-          "publishedAt": "2026-12-06T01:53:07+00:00",
-          "text": "🏍 Реактивний БпЛА повз Димер курсом на Київ/Вишгород",
-          "url": "https://t.me/kpszsu/102344"
         }
       ]
     }
