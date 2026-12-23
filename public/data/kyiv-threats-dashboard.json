@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-23T09:58:49.580Z",
+    "generatedAt": "2026-12-23T17:16:42.460Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 11166,
-    "totalObservations": 1863,
-    "totalEpisodes": 811,
-    "latestSourceAt": "2026-12-23T09:24:11+00:00",
+    "totalSourcePosts": 11188,
+    "totalObservations": 1870,
+    "totalEpisodes": 813,
+    "latestSourceAt": "2026-12-23T16:12:27+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5658,13 +5658,13 @@
       "label": "23 Dec 2026",
       "start": "2026-12-23",
       "end": "2026-12-23",
-      "total": 4,
+      "total": 6,
       "categories": {
-        "attack-drone": 0,
+        "attack-drone": 1,
         "jet-drone": 2,
         "banderol": 0,
         "cruise-missile": 1,
-        "ballistic-missile": 1
+        "ballistic-missile": 2
       }
     }
   ],
@@ -7550,13 +7550,13 @@
       "label": "Uke 52, 2026",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "total": 9,
+      "total": 11,
       "categories": {
-        "attack-drone": 0,
+        "attack-drone": 1,
         "jet-drone": 6,
         "banderol": 0,
         "cruise-missile": 1,
-        "ballistic-missile": 2
+        "ballistic-missile": 3
       }
     }
   ],
@@ -8126,17 +8126,75 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 52,
+      "total": 54,
       "categories": {
-        "attack-drone": 5,
+        "attack-drone": 6,
         "jet-drone": 37,
         "banderol": 0,
         "cruise-missile": 1,
-        "ballistic-missile": 9
+        "ballistic-missile": 10
       }
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "attack-drone-107410",
+      "category": "attack-drone",
+      "startedAt": "2026-12-23T14:04:47+00:00",
+      "endedAt": "2026-12-23T14:04:47+00:00",
+      "sourcePosts": [
+        {
+          "id": 107410,
+          "publishedAt": "2026-12-23T14:04:47+00:00",
+          "text": "🛵 Група БпЛА повз Бориспіль на Київ!",
+          "url": "https://t.me/kpszsu/107410"
+        }
+      ]
+    },
+    {
+      "id": "ballistic-missile-107359",
+      "category": "ballistic-missile",
+      "startedAt": "2026-12-23T11:25:50+00:00",
+      "endedAt": "2026-12-23T11:58:11+00:00",
+      "sourcePosts": [
+        {
+          "id": 107359,
+          "publishedAt": "2026-12-23T11:25:50+00:00",
+          "text": "🚀Балістична ракета на Київ!",
+          "url": "https://t.me/kpszsu/107359"
+        },
+        {
+          "id": 107361,
+          "publishedAt": "2026-12-23T11:27:49+00:00",
+          "text": "🚀Ще одна балістична ракета на Київ!",
+          "url": "https://t.me/kpszsu/107361"
+        },
+        {
+          "id": 107367,
+          "publishedAt": "2026-12-23T11:46:29+00:00",
+          "text": "🚀Балістика на Київ!",
+          "url": "https://t.me/kpszsu/107367"
+        },
+        {
+          "id": 107369,
+          "publishedAt": "2026-12-23T11:48:10+00:00",
+          "text": "🚀Балістика на Київ!",
+          "url": "https://t.me/kpszsu/107369"
+        },
+        {
+          "id": 107370,
+          "publishedAt": "2026-12-23T11:50:10+00:00",
+          "text": "🚀Ще балістика на Київ!",
+          "url": "https://t.me/kpszsu/107370"
+        },
+        {
+          "id": 107371,
+          "publishedAt": "2026-12-23T11:58:11+00:00",
+          "text": "🚀Повторно балістика на Київ!",
+          "url": "https://t.me/kpszsu/107371"
+        }
+      ]
+    },
     {
       "id": "cruise-missile-107308",
       "category": "cruise-missile",
@@ -8754,40 +8812,6 @@
           "publishedAt": "2026-12-09T13:35:29+00:00",
           "text": "🏍 Реактивний БпЛА на Київ",
           "url": "https://t.me/kpszsu/103369"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-103198",
-      "category": "jet-drone",
-      "startedAt": "2026-12-08T23:48:44+00:00",
-      "endedAt": "2026-12-08T23:48:44+00:00",
-      "sourcePosts": [
-        {
-          "id": 103198,
-          "publishedAt": "2026-12-08T23:48:44+00:00",
-          "text": "🏍 Реактивний БпЛА вздовж Київського водосховища курсом на Київ",
-          "url": "https://t.me/kpszsu/103198"
-        }
-      ]
-    },
-    {
-      "id": "ballistic-missile-103167",
-      "category": "ballistic-missile",
-      "startedAt": "2026-12-08T20:53:55+00:00",
-      "endedAt": "2026-12-08T20:55:14+00:00",
-      "sourcePosts": [
-        {
-          "id": 103167,
-          "publishedAt": "2026-12-08T20:53:55+00:00",
-          "text": "🚀Балістична ракета на Київ",
-          "url": "https://t.me/kpszsu/103167"
-        },
-        {
-          "id": 103168,
-          "publishedAt": "2026-12-08T20:55:14+00:00",
-          "text": "🚀Ще балістична ракета на Київ",
-          "url": "https://t.me/kpszsu/103168"
         }
       ]
     }
