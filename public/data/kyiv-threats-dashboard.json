@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T03:00:52.468Z",
+    "generatedAt": "2026-12-26T09:57:55.298Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 11207,
-    "totalObservations": 1873,
-    "totalEpisodes": 814,
-    "latestSourceAt": "2026-12-26T02:54:17+00:00",
+    "totalSourcePosts": 11222,
+    "totalObservations": 1877,
+    "totalEpisodes": 815,
+    "latestSourceAt": "2026-12-26T09:56:07+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -5672,10 +5672,10 @@
       "label": "26 Dec 2026",
       "start": "2026-12-26",
       "end": "2026-12-26",
-      "total": 1,
+      "total": 2,
       "categories": {
         "attack-drone": 0,
-        "jet-drone": 0,
+        "jet-drone": 1,
         "banderol": 0,
         "cruise-missile": 0,
         "ballistic-missile": 1
@@ -7564,10 +7564,10 @@
       "label": "Uke 52, 2026",
       "start": "2026-12-21",
       "end": "2026-12-27",
-      "total": 12,
+      "total": 13,
       "categories": {
         "attack-drone": 1,
-        "jet-drone": 6,
+        "jet-drone": 7,
         "banderol": 0,
         "cruise-missile": 1,
         "ballistic-missile": 4
@@ -8140,10 +8140,10 @@
       "label": "December 2026",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "total": 55,
+      "total": 56,
       "categories": {
         "attack-drone": 6,
-        "jet-drone": 37,
+        "jet-drone": 38,
         "banderol": 0,
         "cruise-missile": 1,
         "ballistic-missile": 11
@@ -8151,6 +8151,38 @@
     }
   ],
   "recentEpisodes": [
+    {
+      "id": "jet-drone-107594",
+      "category": "jet-drone",
+      "startedAt": "2026-12-26T06:58:44+00:00",
+      "endedAt": "2026-12-26T09:56:07+00:00",
+      "sourcePosts": [
+        {
+          "id": 107594,
+          "publishedAt": "2026-12-26T06:58:44+00:00",
+          "text": "🏍 Київ - реактивний БпЛА над містом. (Дарниця)",
+          "url": "https://t.me/kpszsu/107594"
+        },
+        {
+          "id": 107616,
+          "publishedAt": "2026-12-26T08:24:06+00:00",
+          "text": "🏍 Реактивний БпЛА в р-ні Борисполя у напрямку Києва.",
+          "url": "https://t.me/kpszsu/107616"
+        },
+        {
+          "id": 107630,
+          "publishedAt": "2026-12-26T09:45:09+00:00",
+          "text": "🏍 Реактивний БпЛА на сході Київщини у напрямку Києва.",
+          "url": "https://t.me/kpszsu/107630"
+        },
+        {
+          "id": 107632,
+          "publishedAt": "2026-12-26T09:56:07+00:00",
+          "text": "🏍 Реактивний БпЛА в р-ні Борисполя у напрямку Києва.",
+          "url": "https://t.me/kpszsu/107632"
+        }
+      ]
+    },
     {
       "id": "ballistic-missile-107455",
       "category": "ballistic-missile",
@@ -8794,38 +8826,6 @@
           "publishedAt": "2026-12-10T18:51:42+00:00",
           "text": "🚀Балістика на Київ.",
           "url": "https://t.me/kpszsu/103860"
-        }
-      ]
-    },
-    {
-      "id": "jet-drone-103600",
-      "category": "jet-drone",
-      "startedAt": "2026-12-10T00:29:36+00:00",
-      "endedAt": "2026-12-10T00:32:50+00:00",
-      "sourcePosts": [
-        {
-          "id": 103600,
-          "publishedAt": "2026-12-10T00:29:36+00:00",
-          "text": "🏍 Реактивний БпЛА курсом на Київ зі сходу.",
-          "url": "https://t.me/kpszsu/103600"
-        },
-        {
-          "id": 103601,
-          "publishedAt": "2026-12-10T00:30:53+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Бортничі.",
-          "url": "https://t.me/kpszsu/103601"
-        },
-        {
-          "id": 103602,
-          "publishedAt": "2026-12-10T00:31:40+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Позняки.",
-          "url": "https://t.me/kpszsu/103602"
-        },
-        {
-          "id": 103603,
-          "publishedAt": "2026-12-10T00:32:50+00:00",
-          "text": "🏍 Київ: Реактивний БпЛА курсом на Голосіїв/Деміївку.",
-          "url": "https://t.me/kpszsu/103603"
         }
       ]
     }
