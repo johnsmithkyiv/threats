@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T20:53:30.583Z",
+    "generatedAt": "2026-12-27T00:48:03.186Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 11248,
-    "totalObservations": 1883,
+    "totalSourcePosts": 11250,
+    "totalObservations": 1884,
     "totalEpisodes": 818,
-    "latestSourceAt": "2026-12-26T20:46:26+00:00",
+    "latestSourceAt": "2026-12-27T00:28:21+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -8155,13 +8155,19 @@
       "id": "jet-drone-107786",
       "category": "jet-drone",
       "startedAt": "2026-12-26T20:46:26+00:00",
-      "endedAt": "2026-12-26T20:46:26+00:00",
+      "endedAt": "2026-12-26T21:13:25+00:00",
       "sourcePosts": [
         {
           "id": 107786,
           "publishedAt": "2026-12-26T20:46:26+00:00",
           "text": "🏍 Реактивні БпЛА на Київ з півночі.",
           "url": "https://t.me/kpszsu/107786"
+        },
+        {
+          "id": 107791,
+          "publishedAt": "2026-12-26T21:13:25+00:00",
+          "text": "🏍 Реактивний БпЛА в у напрямку Києва із заходу..",
+          "url": "https://t.me/kpszsu/107791"
         }
       ]
     },
