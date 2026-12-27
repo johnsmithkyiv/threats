@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-27T14:36:50.220Z",
+    "generatedAt": "2026-12-27T19:46:34.335Z",
     "coverageStart": "2022-02-24T00:00:00.000+02:00",
     "sourceName": "Ukrainian Air Force official Telegram channel",
     "sourceUrl": "https://t.me/kpszsu",
-    "totalSourcePosts": 11295,
-    "totalObservations": 1903,
+    "totalSourcePosts": 11321,
+    "totalObservations": 1914,
     "totalEpisodes": 821,
-    "latestSourceAt": "2026-12-27T14:25:07+00:00",
+    "latestSourceAt": "2026-12-27T19:16:36+00:00",
     "collectionComplete": true
   },
   "daily": [
@@ -8169,7 +8169,7 @@
       "id": "jet-drone-107999",
       "category": "jet-drone",
       "startedAt": "2026-12-27T13:13:10+00:00",
-      "endedAt": "2026-12-27T14:07:34+00:00",
+      "endedAt": "2026-12-27T18:49:57+00:00",
       "sourcePosts": [
         {
           "id": 107999,
@@ -8260,6 +8260,72 @@
           "publishedAt": "2026-12-27T14:07:34+00:00",
           "text": "🏍 Київщина: Реактивний БпЛА повз Боярку, курсом на Київ.",
           "url": "https://t.me/kpszsu/108023"
+        },
+        {
+          "id": 108055,
+          "publishedAt": "2026-12-27T16:06:02+00:00",
+          "text": "🏍 Київ: Реактивний БпЛА курсом на Пущу-Водицю.",
+          "url": "https://t.me/kpszsu/108055"
+        },
+        {
+          "id": 108056,
+          "publishedAt": "2026-12-27T16:08:37+00:00",
+          "text": "🏍 Київ: Реактивний БпЛА курсом на Жуляни.",
+          "url": "https://t.me/kpszsu/108056"
+        },
+        {
+          "id": 108057,
+          "publishedAt": "2026-12-27T16:10:13+00:00",
+          "text": "🏍 Київ: Реактивний БпЛА курсом на Печерськ.",
+          "url": "https://t.me/kpszsu/108057"
+        },
+        {
+          "id": 108058,
+          "publishedAt": "2026-12-27T16:11:15+00:00",
+          "text": "🏍 Київ: Реактивний БпЛА курсом на Оболонь.",
+          "url": "https://t.me/kpszsu/108058"
+        },
+        {
+          "id": 108060,
+          "publishedAt": "2026-12-27T16:14:23+00:00",
+          "text": "🏍 Київ: Реактивний БпЛА курсом на Троєщину.",
+          "url": "https://t.me/kpszsu/108060"
+        },
+        {
+          "id": 108091,
+          "publishedAt": "2026-12-27T18:04:15+00:00",
+          "text": "🏍 Київ: реактивний БпЛА курсом на Жуляни",
+          "url": "https://t.me/kpszsu/108091"
+        },
+        {
+          "id": 108095,
+          "publishedAt": "2026-12-27T18:24:33+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на місто з півдня",
+          "url": "https://t.me/kpszsu/108095"
+        },
+        {
+          "id": 108097,
+          "publishedAt": "2026-12-27T18:26:47+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Видубичі",
+          "url": "https://t.me/kpszsu/108097"
+        },
+        {
+          "id": 108102,
+          "publishedAt": "2026-12-27T18:36:15+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Нижні Сади",
+          "url": "https://t.me/kpszsu/108102"
+        },
+        {
+          "id": 108103,
+          "publishedAt": "2026-12-27T18:37:48+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Видубичі",
+          "url": "https://t.me/kpszsu/108103"
+        },
+        {
+          "id": 108109,
+          "publishedAt": "2026-12-27T18:49:57+00:00",
+          "text": "🏍 Київ: реактивний БпЛА на Видубичі",
+          "url": "https://t.me/kpszsu/108109"
         }
       ]
     },
